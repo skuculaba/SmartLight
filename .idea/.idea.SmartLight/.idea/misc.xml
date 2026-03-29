@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="WokwiProjectSettings">
+    <option name="wokwiConfigPath" value="SmartLight.Hardware\SmartLight_Hardware\wokwi.toml" />
+    <option name="wokwiDiagramPath" value="SmartLight.Hardware\SmartLight_Hardware\diagram.json" />
+  </component>
+</project>

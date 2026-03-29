@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"name": "SmartLight_Hardware",
+			"path": "../SmartLight.Hardware_new/SmartLight_Hardware"
+		}
+	],
+	"settings": {}
+}
